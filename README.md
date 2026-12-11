@@ -2,7 +2,7 @@
 
 Interactive Streamlit + Plotly dashboard for BIDM Assignment 3.
 
-**Live app:** ADD-YOUR-STREAMLIT-URL-HERE
+**Live app:** https://bidm-bi-app-xnescwrgfqgrsdqpvracu8.streamlit.app/
 
 ![Dashboard screenshot](screenshots/dashboard.png)
 
